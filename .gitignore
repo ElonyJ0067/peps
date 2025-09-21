@@ -26,3 +26,11 @@ coverage.xml
 # Builds
 /sphinx-warnings.txt
 /peps/numerical.rst
+# Local
+.env
+.env.local
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
