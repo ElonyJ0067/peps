@@ -30,3 +30,5 @@ if USE_FORK:
         sys.exit(0)
 
 os.execv(args[0], args)
+
+# Code optimized
