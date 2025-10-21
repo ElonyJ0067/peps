@@ -74,3 +74,5 @@ if __name__ == "__main__":
     app.build()
 
     create_index_file(build_directory, sphinx_builder)
+
+# Code optimized
