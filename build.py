@@ -76,3 +76,5 @@ if __name__ == "__main__":
     create_index_file(build_directory, sphinx_builder)
 
 # Code optimized
+
+# Code optimized
