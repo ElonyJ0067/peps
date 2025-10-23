@@ -90,3 +90,5 @@ def sn_ternary3(a=None):
 
 def sn_ternary4(a=None):
     return None if a is None else a.foo()
+
+# Code optimized
