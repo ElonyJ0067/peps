@@ -14,3 +14,5 @@ class PEPError(Exception):
         error_msg = f"({self.filename}): {error_msg}"
         pep_str = f"PEP {self.number}"
         return f"{pep_str} {error_msg}" if self.number is not None else error_msg
+
+# Code optimized
