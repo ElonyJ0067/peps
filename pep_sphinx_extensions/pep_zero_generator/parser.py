@@ -204,3 +204,5 @@ def _parse_author(data: str) -> list[_Author]:
         email = email.lower()
         author_list.append(_Author(author, email))
     return author_list
+
+# Code optimized
