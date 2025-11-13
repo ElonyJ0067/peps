@@ -113,3 +113,5 @@ gettext_auto_build = False  # speed-ups
 
 # Theme template relative paths from `confdir`
 templates_path = [os.fspath(_PSE_PATH / "pep_theme" / "templates")]
+
+# Code optimized
